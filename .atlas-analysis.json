@@ -1,0 +1,185 @@
+{
+  "projectType": "infrastructure",
+  "projectName": "RuView",
+  "projectDescription": "WiFi DensePose turns commodity WiFi signals into real-time human pose estimation, vital sign monitoring, and presence detection without cameras or wearables.",
+  "theme": "aspen",
+  "primaryColor": "#848c8e",
+  "lightColor": "#11161e",
+  "darkColor": "#cfd0d2",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/how-it-works",
+              "concepts/csi-basics",
+              "concepts/signal-processing",
+              "concepts/self-learning"
+            ]
+          },
+          {
+            "group": "Hardware Setup",
+            "pages": [
+              "hardware/overview",
+              "hardware/esp32-mesh",
+              "hardware/intel-5300",
+              "hardware/commodity-wifi"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/kubernetes",
+              "deployment/edge-devices",
+              "deployment/production"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/vital-signs",
+              "guides/multi-person-tracking",
+              "guides/through-wall-sensing",
+              "guides/training-models",
+              "guides/edge-modules"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "REST API",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/sensing",
+              "api/websocket",
+              "api/models"
+            ]
+          },
+          {
+            "group": "Rust Crates",
+            "pages": [
+              "crates/overview",
+              "crates/core",
+              "crates/signal",
+              "crates/nn",
+              "crates/hardware",
+              "crates/vitals",
+              "crates/mat"
+            ]
+          },
+          {
+            "group": "Python SDK",
+            "pages": [
+              "python/overview",
+              "python/installation",
+              "python/api-reference"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Architecture",
+        "groups": [
+          {
+            "group": "Design Decisions",
+            "pages": [
+              "architecture/overview",
+              "architecture/ruvsense",
+              "architecture/signal-line",
+              "architecture/cross-viewpoint-fusion"
+            ]
+          },
+          {
+            "group": "Domain Models",
+            "pages": [
+              "architecture/ddd/overview",
+              "architecture/ddd/signal-processing",
+              "architecture/ddd/hardware-platform"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Use Cases",
+        "groups": [
+          {
+            "group": "Healthcare",
+            "pages": [
+              "use-cases/elderly-care",
+              "use-cases/hospital-monitoring",
+              "use-cases/sleep-apnea"
+            ]
+          },
+          {
+            "group": "Smart Building",
+            "pages": [
+              "use-cases/occupancy",
+              "use-cases/hvac-optimization",
+              "use-cases/security"
+            ]
+          },
+          {
+            "group": "Emergency Response",
+            "pages": [
+              "use-cases/disaster-response",
+              "use-cases/search-rescue",
+              "use-cases/triage"
+            ]
+          },
+          {
+            "group": "Robotics",
+            "pages": [
+              "use-cases/cobot-safety",
+              "use-cases/android-awareness",
+              "use-cases/warehouse-amr"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Real-time WiFi-based human pose estimation with 17 body keypoints",
+    "Contactless vital sign monitoring (breathing rate 6-30 BPM, heart rate 40-120 BPM)",
+    "Through-wall sensing up to 5m depth using Fresnel zone geometry",
+    "Multi-person tracking with multistatic ESP32 mesh (4-6 nodes)",
+    "Self-learning AI that trains from raw WiFi without labeled data (ADR-024)",
+    "Cross-environment domain generalization for any room deployment (ADR-027)",
+    "810x faster Rust implementation with 54,000 frames/sec pipeline",
+    "Edge intelligence with 65 WASM modules for ESP32 (ADR-041)",
+    "Privacy-first design - no cameras, no video, no image storage",
+    "Docker deployment in 30 seconds with 132 MB image",
+    "RVF model containers for portable edge/cloud/browser execution",
+    "Complete disaster response toolkit (WiFi-Mat) for survivor detection"
+  ],
+  "publicApiSurface": [
+    "REST API: GET /api/sensing/status, POST /api/sensing/start, GET /api/sensing/frames",
+    "WebSocket: ws://localhost:3001/ws for real-time CSI streaming",
+    "CLI: wifi-densepose mat detect, wifi-densepose version",
+    "Rust crates: wifi-densepose-core, wifi-densepose-signal, wifi-densepose-nn, wifi-densepose-hardware",
+    "Python SDK: wifi_densepose.sensing, wifi_densepose.hardware, wifi_densepose.models",
+    "Docker images: ruvnet/wifi-densepose:latest (Rust), ruvnet/wifi-densepose:python",
+    "Edge modules: 65 WASM modules for on-device inference (medical, security, building, retail, industrial, exotic)",
+    "ESP32 firmware: TDM protocol, multi-band CSI capture, channel hopping (1/6/11)",
+    "RuVector integration: mincut, attn-mincut, temporal-tensor, solver, attention (5 crates)",
+    "Signal processing: Hampel filter, SpotFi AoA, Fresnel zone analysis, BVP extraction, spectrogram",
+    "Neural models: DensePose backbone, AETHER re-identification, MERIDIAN domain adaptation",
+    "Training API: Self-supervised pretraining, supervised fine-tuning, cross-modal alignment"
+  ]
+}
